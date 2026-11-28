@@ -1,0 +1,6 @@
+{
+  "name": "Gearlock Interactive — HTML Site Copy",
+  "description": "Standalone HTML, CSS, and asset copy of gearlockinteractive.my.canva.site ready for hosting anywhere.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
